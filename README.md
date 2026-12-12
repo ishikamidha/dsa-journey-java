@@ -43,6 +43,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 | [0033-search-in-rotated-sorted-array](https://github.com/ishikamidha/dsa-journey-java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0048-rotate-image](https://github.com/ishikamidha/dsa-journey-java/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/ishikamidha/dsa-journey-java/tree/master/0053-maximum-subarray) |
+| [0074-search-a-2d-matrix](https://github.com/ishikamidha/dsa-journey-java/tree/master/0074-search-a-2d-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ishikamidha/dsa-journey-java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ishikamidha/dsa-journey-java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ishikamidha/dsa-journey-java/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -64,6 +65,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/ishikamidha/dsa-journey-java/tree/master/0048-rotate-image) |
+| [0074-search-a-2d-matrix](https://github.com/ishikamidha/dsa-journey-java/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ishikamidha/dsa-journey-java/tree/master/0240-search-a-2d-matrix-ii) |
 | [1672-richest-customer-wealth](https://github.com/ishikamidha/dsa-journey-java/tree/master/1672-richest-customer-wealth) |
 ## Math
@@ -132,6 +134,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ishikamidha/dsa-journey-java/tree/master/0033-search-in-rotated-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/ishikamidha/dsa-journey-java/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/ishikamidha/dsa-journey-java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ishikamidha/dsa-journey-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ishikamidha/dsa-journey-java/tree/master/0240-search-a-2d-matrix-ii) |
