@@ -171,6 +171,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 | [0355-design-twitter](https://github.com/ishikamidha/dsa-journey-java/tree/master/0355-design-twitter) |
 | [0705-design-hashset](https://github.com/ishikamidha/dsa-journey-java/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/ishikamidha/dsa-journey-java/tree/master/0707-design-linked-list) |
+| [0901-online-stock-span](https://github.com/ishikamidha/dsa-journey-java/tree/master/0901-online-stock-span) |
 | [1396-design-underground-system](https://github.com/ishikamidha/dsa-journey-java/tree/master/1396-design-underground-system) |
 | [1603-design-parking-system](https://github.com/ishikamidha/dsa-journey-java/tree/master/1603-design-parking-system) |
 ## Simulation
@@ -239,6 +240,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 | [0150-evaluate-reverse-polish-notation](https://github.com/ishikamidha/dsa-journey-java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/ishikamidha/dsa-journey-java/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/ishikamidha/dsa-journey-java/tree/master/0844-backspace-string-compare) |
+| [0901-online-stock-span](https://github.com/ishikamidha/dsa-journey-java/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -272,4 +274,12 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 | [0203-remove-linked-list-elements](https://github.com/ishikamidha/dsa-journey-java/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/ishikamidha/dsa-journey-java/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/ishikamidha/dsa-journey-java/tree/master/0234-palindrome-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ishikamidha/dsa-journey-java/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ishikamidha/dsa-journey-java/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
