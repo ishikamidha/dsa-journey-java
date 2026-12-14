@@ -1,27 +1,22 @@
 class Solution {
     public boolean isValid(String s) {
-        Stack<Character> stack = new Stack<>();
-
-        for(int i=0;i<s.length();i++){
-            char ch = s.charAt(i);
-
-            if(ch=='('||ch=='{'||ch=='['){
-                stack.push(ch);
+        Deque<Character> st= new ArrayDeque<>();
+        for(char c: s.toCharArray()){
+            if(c=='('||c=='['||c=='{'){
+                st.push(c);
             }
-            else if(ch==')'||ch=='}'||ch==']'){
-                if(stack.isEmpty()){
+            else{
+                if(st.isEmpty()){
                     return false;
                 }
-
-                char top = stack.pop();
-                if((ch==')'&& top!='(')||
-                (ch=='}'&& top!='{')||
-                (ch==']'&& top!='[')){
+                char top=st.pop();
+                if((c==')' && top!='(')||
+                (c==']'&& top!='[')||
+                (c=='}'&& top!='{')){
                     return false;
                 }
             }
         }
-        return stack.isEmpty();
-
+        return st.isEmpty();
     }
 }
