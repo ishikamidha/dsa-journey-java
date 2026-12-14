@@ -55,6 +55,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 | [0240-search-a-2d-matrix-ii](https://github.com/ishikamidha/dsa-journey-java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/ishikamidha/dsa-journey-java/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ishikamidha/dsa-journey-java/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/ishikamidha/dsa-journey-java/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/ishikamidha/dsa-journey-java/tree/master/0705-design-hashset) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ishikamidha/dsa-journey-java/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1095-find-in-mountain-array](https://github.com/ishikamidha/dsa-journey-java/tree/master/1095-find-in-mountain-array) |
@@ -131,6 +132,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 | [0242-valid-anagram](https://github.com/ishikamidha/dsa-journey-java/tree/master/0242-valid-anagram) |
 | [0355-design-twitter](https://github.com/ishikamidha/dsa-journey-java/tree/master/0355-design-twitter) |
 | [0387-first-unique-character-in-a-string](https://github.com/ishikamidha/dsa-journey-java/tree/master/0387-first-unique-character-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/ishikamidha/dsa-journey-java/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/ishikamidha/dsa-journey-java/tree/master/0705-design-hashset) |
 | [1396-design-underground-system](https://github.com/ishikamidha/dsa-journey-java/tree/master/1396-design-underground-system) |
 ## Binary Search
@@ -243,6 +245,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 | [0020-valid-parentheses](https://github.com/ishikamidha/dsa-journey-java/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ishikamidha/dsa-journey-java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/ishikamidha/dsa-journey-java/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/ishikamidha/dsa-journey-java/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/ishikamidha/dsa-journey-java/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/ishikamidha/dsa-journey-java/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
@@ -285,6 +288,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/ishikamidha/dsa-journey-java/tree/master/0496-next-greater-element-i) |
 | [0901-online-stock-span](https://github.com/ishikamidha/dsa-journey-java/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
