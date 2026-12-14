@@ -51,6 +51,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ishikamidha/dsa-journey-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/ishikamidha/dsa-journey-java/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/ishikamidha/dsa-journey-java/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/ishikamidha/dsa-journey-java/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ishikamidha/dsa-journey-java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/ishikamidha/dsa-journey-java/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ishikamidha/dsa-journey-java/tree/master/0485-max-consecutive-ones) |
@@ -251,6 +252,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/ishikamidha/dsa-journey-java/tree/master/0239-sliding-window-maximum) |
 | [0355-design-twitter](https://github.com/ishikamidha/dsa-journey-java/tree/master/0355-design-twitter) |
 ## Bit Manipulation
 |  |
@@ -259,6 +261,7 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/ishikamidha/dsa-journey-java/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/ishikamidha/dsa-journey-java/tree/master/0387-first-unique-character-in-a-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ishikamidha/dsa-journey-java/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Manacher
@@ -287,4 +290,16 @@ Solutions are auto-pushed here via [LeetHub](https://github.com/arunbhardwaj/Lee
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/ishikamidha/dsa-journey-java/tree/master/0901-online-stock-span) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/ishikamidha/dsa-journey-java/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/ishikamidha/dsa-journey-java/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/ishikamidha/dsa-journey-java/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
