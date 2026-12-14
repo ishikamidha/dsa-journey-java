@@ -1,19 +1,16 @@
 class StockSpanner {
-        Deque<int[]> stack;
+      private Deque<int[]> st;
     public StockSpanner() {
-       stack=new ArrayDeque<>();
+        st= new ArrayDeque<>();
     }
     
     public int next(int price) {
         int span=1;
-
-       
-            while(!stack.isEmpty() && stack.peek()[0]<=price){
-             span+=stack.pop()[1];
-            }
-            stack.push(new int[]{price,span});
-            return span;
-        
+        while(!st.isEmpty()&& st.peek()[0]<=price){
+            span+=st.pop()[1];
+        }
+        st.push(new int[] {price,span});
+        return span;
     }
 }
 
