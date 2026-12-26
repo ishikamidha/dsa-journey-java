@@ -1,14 +1,12 @@
-import java.util.*;
-
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-        HashSet<Integer> array =new HashSet<>();
-        for(int num : nums){
-            if(array.contains(num)){
+        Arrays.sort(nums);
+        for(int j = 1; j < nums.length; j++){
+            if(nums[j-1] == nums[j]){
                 return true;
             }
-            array.add(num);
         }
         return false;
+        
     }
 }
