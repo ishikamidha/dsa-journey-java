@@ -10,9 +10,6 @@ class Solution {
         Arrays.sort(s_arr);
         Arrays.sort(t_arr);
 
-        if(Arrays.equals(s_arr,t_arr)){
-                return true;
-            }
-        return false;
+        return Arrays.equals(s_arr,t_arr);
     }
 }
