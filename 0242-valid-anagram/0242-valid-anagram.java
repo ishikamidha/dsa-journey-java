@@ -4,12 +4,17 @@ class Solution {
         if(s.length() != t.length()){
             return false;
         }
-        char[] s_arr = s.toCharArray();
-        char[] t_arr = t.toCharArray();
-
-        Arrays.sort(s_arr);
-        Arrays.sort(t_arr);
-
-        return Arrays.equals(s_arr,t_arr);
+        int[] count = new int[26];
+        for(int i=0;i<s.length();i++){
+            count[s.charAt(i)-'a']++;
+            count[t.charAt(i)-'a']--;
+        }
+        for(int c : count){
+            if(c!=0){
+                return false;
+            }
+            
+        }
+        return true;
     }
 }
